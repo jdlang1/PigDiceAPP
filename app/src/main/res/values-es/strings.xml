@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dados de cerdo</string>
+    <string name="welcome_to_pig_dice_app">Bienvenido a la aplicación Dados de cerdo</string>
+    <string name="about">Acerca de</string>
+    <string name="support">Apoyo</string>
+    <string name="dice_splash_image">Imagen de dados</string>
+    <string name="pig">CERDO</string>
+    <string name="you">Tú</string>
+    <string name="computer">Computadora</string>
+    <string name="games_won">Juegos ganados</string>
+    <string name="total_score">Puntaje total</string>
+    <string name="turn_total">Total de turnos</string>
+    <string name="player_wins">0</string>
+    <string name="player_total_score">0</string>
+    <string name="player_turn_score">0</string>
+    <string name="computer_wins">0</string>
+    <string name="computer_total_score">0</string>
+    <string name="computer_turn_score">0</string>
+    <string name="dice_image_1">Imagen de dados</string>
+    <string name="dice_image_2">Imagen de dados</string>
+    <string name="roll_btn">Rollo</string>
+    <string name="hold_btn">Sostener</string>
+    <string name="dice_total">Total de dados</string>
+    <string name="img_winner">Imagen del ganador</string>
+    <string name="img_loser">Imagen de perdedor</string>
+    <string name="player_rolls_snake_eyes">El jugador pone ojos de serpiente</string>
+    <string name="player_rolls_a_1">El jugador tira un 1</string>
+    <string name="player_rolls">Rollos de jugador %1$s</string>
+    <string name="computer_rolls_snake_eyes">La computadora pone ojos de serpiente</string>
+    <string name="computer_rolls_a_1">La computadora saca un 1</string>
+    <string name="computer_rolls">Rollos de computadora %1$s</string>
+    <string name="show_leader_board">Mostrar tabla de líderes</string>
+    <string name="play_game">Jugar un juego</string>
+    <string name="pig_leader_board">Tabla de líderes de cerdos</string>
+</resources>
